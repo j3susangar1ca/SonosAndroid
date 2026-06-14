@@ -1,0 +1,6 @@
+{
+  "name": "Office Jukebox",
+  "description": "Premium Sonos One SL hardware controller and stream orchestrator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
